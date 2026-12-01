@@ -1,3 +1,6 @@
 [submodule "external/OpticalFlow"]
 	path = external/OpticalFlow
 	url = https://github.com/PX4/OpticalFlow.git
+[submodule "models/CfAR-Dragonfly"]
+	path = models/CfAR-Dragonfly
+	url = https://github.com/UVicCfAR/CfAR-Dragonfly.git
