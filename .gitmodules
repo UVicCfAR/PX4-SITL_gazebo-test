@@ -7,3 +7,9 @@
 [submodule "models/0161-Dragonfly"]
 	path = models/0161-Dragonfly
 	url = https://github.com/UVicCfAR/0161-Dragonfly.git
+[submodule "models/0120-MIMIQ"]
+	path = models/0120-MIMIQ
+	url = https://github.com/UVicCfAR/0120-MIMIQ.git
+[submodule "models/0131-MIMIQ_Light"]
+	path = models/0131-MIMIQ_Light
+	url = https://github.com/UVicCfAR/0131-MIMIQ_Light.git
