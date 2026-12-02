@@ -13,3 +13,12 @@
 [submodule "models/0131-MIMIQ_Light"]
 	path = models/0131-MIMIQ_Light
 	url = https://github.com/UVicCfAR/0131-MIMIQ_Light.git
+[submodule "models/0162-Heron"]
+	path = models/0162-Heron
+	url = https://github.com/UVicCfAR/0162-Heron.git
+[submodule "models/0093-Mini_E"]
+	path = models/0093-Mini_E
+	url = https://github.com/UVicCfAR/0093-Mini_E.git
+[submodule "models/0106-BATCopter"]
+	path = models/0106-BATCopter
+	url = https://github.com/UVicCfAR/0106-BATCopter.git
