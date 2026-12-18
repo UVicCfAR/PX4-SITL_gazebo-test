@@ -4,21 +4,28 @@
 [submodule "models/0152-Otter"]
 	path = models/0152-Otter
 	url = https://github.com/UVicCfAR/0152-Otter.git
+	branch = gazebo-classic
 [submodule "models/0161-Dragonfly"]
 	path = models/0161-Dragonfly
 	url = https://github.com/UVicCfAR/0161-Dragonfly.git
+	branch = gazebo-classic
 [submodule "models/0120-MIMIQ"]
 	path = models/0120-MIMIQ
 	url = https://github.com/UVicCfAR/0120-MIMIQ.git
+	branch = gazebo-classic
 [submodule "models/0131-MIMIQ_Light"]
 	path = models/0131-MIMIQ_Light
 	url = https://github.com/UVicCfAR/0131-MIMIQ_Light.git
+	branch = gazebo-classic
 [submodule "models/0162-Heron"]
 	path = models/0162-Heron
 	url = https://github.com/UVicCfAR/0162-Heron.git
+	branch = gazebo-classic
 [submodule "models/0093-Mini_E"]
 	path = models/0093-Mini_E
 	url = https://github.com/UVicCfAR/0093-Mini_E.git
+	branch = gazebo-classic
 [submodule "models/0106-BATCopter"]
 	path = models/0106-BATCopter
 	url = https://github.com/UVicCfAR/0106-BATCopter.git
+	branch = gazebo-classic
